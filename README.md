@@ -1,107 +1,97 @@
-<div align="center">
-  <img height="300" src="https://imgs.search.brave.com/chK-gWLixldvmHZA5SuiovFduqTKl9b-PGYv14FLnwU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYW1v/LmdpdGh1YnVzZXJj/b250ZW50LmNvbS81/MDQ2Y2IwODM0MThm/ZDE5MjJiN2Y1OTkw/ZTU5NGMzYmIwNmY1/ZDg3ZTU1MTZjZDg4/MzlhZTBhYTQ4YjNh/ZWM0LzY4NzQ3NDcw/NzMzYTJmMmY2OTZk/NjE2NzY1NzMyZTcz/NzE3NTYxNzI2NTcz/NzA2MTYzNjUyZDYz/NjQ2ZTJlNjM2ZjZk/MmY2MzZmNmU3NDY1/NmU3NDJmNzYzMTJm/MzUzNzM2Mzk2NjYz/MzQzMDMxNjIzNjMz/MzE2MjYxNjIzMTYx/NjQ2NDYyMzI2MTYy/MmYzMTM1MzQzMTM1/MzgzMDM2MzEzMTM2/MzIzNDJkNTQ0NTM2/MzQ1MTQ3NGI1MjRh/NDczODUzNTc0MTQ5/NTU1MzM3NGU1MzJm/NmI2NTMxMzc1YTc3/NjQ0NzQyNTQ2ZjY0/NjQ0OTM4NzA0NDZk/MzQzODZiNTA2Zjcz/Nzc2YzdhNmE1MzU2/NGQ0ZDJkNTM3ODRm/NzAzNzQzNTYzNTM5/NDI1YTc3MmQ3YTUw/NTA2NzY0NmUzNDZh/NTU3NzU2NjM0YTQ1/MzE1YTc2NTc1MTU1/Nzg3NzZiNmQ3OTQ1/Nzg2NzZjNGU3MTQ3/NzAzMDQ5NzY1NDRh/NWE2MTZkNTc0YzQ5/MzI3YTc2NTk1NzQ4/Mzg0YjMzMmQ3MzVm/MzQ3OTczN2E2Mzcw/MzI3Mjc5NTQ0OTMw/NDg3MTU0NGY2MTYx/NTU2ZjY4NzI0OTM4/NTA0OTM2NDY1ODc5/Mzg2MzM5NTA1Nzc0/NDI2YzcxNDE1NjZj/NTU1MzM1Njk3YTcw/NjQ2MzQ5NTg0NDVh/NzE0NDU5NzY3MDcy/NTI3MTVhMzIzOTUw/NzczMDZmMmY2MzZm/NjQ2OTZlNjcyZDY2/NzI2NTYxNmIyZTY3/Njk2Ng"  />
-</div>
+<a href="https://www.utsabgautam.com.np">
+  <img src="./assets/banner.svg" width="100%" alt="Utsab Gautam — Computer Engineer. Full Stack Developer & QA at Nest Nepal." />
+</a>
 
-###
+<p align="center">
+  <a href="https://www.utsabgautam.com.np"><img src="https://img.shields.io/badge/Portfolio-0b1120?style=for-the-badge&logo=googlechrome&logoColor=7c5cff" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/utsab-gautam/"><img src="https://img.shields.io/badge/LinkedIn-0b1120?style=for-the-badge&logo=linkedin&logoColor=3b82f6" alt="LinkedIn" /></a>
+  <a href="mailto:utsabgautam47@gmail.com"><img src="https://img.shields.io/badge/Email-0b1120?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
+  <a href="https://www.facebook.com/EnigmaSolver.8888/"><img src="https://img.shields.io/badge/Facebook-0b1120?style=for-the-badge&logo=facebook&logoColor=3b82f6" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/enigmasolver_8888/"><img src="https://img.shields.io/badge/Instagram-0b1120?style=for-the-badge&logo=instagram&logoColor=a78bfa" alt="Instagram" /></a>
+</p>
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Hey%20there%20%F0%9F%91%8B,%20I'm%20Utsab%20Gautam&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=scaleIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
-</div>
+<img src="https://github.com/Abi2947.png" width="128" align="right" alt="Utsab Gautam" />
 
-###
+### Hey, I'm Utsab, or just Avi 👋
 
-<h3 align="center">A passionate Software Engineer from Nepal<br>You guys can call me "Avi"</h3>
+I'm a **computer engineer from Nepal** who builds full-stack web systems and then tries hard to break them.
+By day I'm a **Full Stack Developer & QA at [Nest Nepal](#-now-building)**, working on a multi-portal SMS platform.
+On the side I freelance on e-commerce, POS and ERP systems.
 
-###
+- 🧠 **Currently exploring:** Next.js internals and AI/ML (my final-year project was a sign-language recogniser)
+- 🧪 **I care about:** clean APIs, fast UIs and tests that catch bugs before users do
+- ⚽ **Offline:** always up for a futsal match
 
-<div align="left">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=abi2947.abi2947&left_text=Profile%20Visitors"  />
-</div>
+<br clear="right" />
 
-###
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<h3 align="left">Connect with me:</h3>
+## 🛠 Stack
 
-###
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,tailwind&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Node.js, Express, Tailwind" /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,redis,docker,githubactions&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Prisma, Redis, Docker, GitHub Actions" /><br />
+  <img src="https://skillicons.dev/icons?i=py,cpp,tensorflow,jest,vitest,postman,git&theme=dark" alt="Python, C++, TensorFlow, Jest, Vitest, Postman, Git" />
+</p>
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/utsab-gautam/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="37" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.facebook.com/EnigmaSolver.8888/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="37" height="25" alt="facebook logo"  />
-  </a>
-  <a href="https://www.instagram.com/enigmasolver_8888/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="37" height="25" alt="instagram logo"  />
-  </a>
-  <a href="utsabgautam47@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="37" height="25" alt="gmail logo"  />
-  </a>
-</div>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-###
+## 🚧 Now building
 
-<h3 align="left">🛠 Language and tools:</h3>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Nest SMS platform · Nest Nepal</h4>
+      <p>One product where platform admins, resellers and their clients send and manage SMS, each with their own portal, permissions and branding.</p>
+      <p><b>My part:</b> bulk approve/reject across every request queue, KYC review, reseller transactions, live message monitoring, and QA across devices before each release.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Under the hood</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Express_5-000?style=flat-square&logo=express" alt="Express" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma" alt="Prisma" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/BullMQ-7c5cff?style=flat-square" alt="BullMQ" />
+        <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio" alt="Socket.io" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
+      <p><sub>Browser → Next.js BFF → Express API → BullMQ queue on Redis → SMPP worker, with Socket.io pushing delivery events back live.</sub></p>
+    </td>
+  </tr>
+</table>
 
-###
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="40" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-</div>
+## 📌 Featured projects
 
-###
+<p align="center">
+  <a href="https://github.com/Abi2947/major_model/tree/avi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=major_model&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Nepali Hand Sign Recognition" /></a>
+  <a href="https://github.com/Abi2947/Farmers_Work"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=Farmers_Work&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Farmers Work" /></a>
+  <a href="https://github.com/Abi2947/Blog_Management_System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=Blog_Management_System&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Blog Management System" /></a>
+  <a href="https://github.com/Abi2947/Chat_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=Chat_app&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Chat App" /></a>
+</p>
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-###
+## 📈 Activity
 
-<h3 align="left">👩‍💻  About Me</h3>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abi2947&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b1120&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&ring_color=7c5cff" height="160" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=Abi2947&hide_border=true&background=0b1120&ring=7c5cff&fire=3b82f6&currStreakLabel=a78bfa&sideLabels=8b98ae&dates=64748b&stroke=1c2740&currStreakNum=e8edf6&sideNums=e8edf6" height="160" alt="Contribution streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abi2947&bg_color=0b1120&color=8b98ae&line=7c5cff&point=3b82f6&area=true&area_color=3b82f6&hide_border=true&radius=12&custom_title=Contributions" width="100%" alt="Contribution graph" />
+</p>
 
-###
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<p align="left">-🔍 You can find my work at: https://github.com/Abi2947?tab=repositories<br>- 📚 I'm currently learning Next.js, AI/ML<br>- ⚡ Lets catch-up for a futsal ⚽</p>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abi2947&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=abi2947&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
+<p align="center">
+  <b>Code today. Change tomorrow.</b><br />
+  <sub>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=abi2947.abi2947&left_text=profile%20views&left_color=0b1120&right_color=7c5cff" alt="Profile views" />
+  </sub>
+</p>

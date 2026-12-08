@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+  <title id="t">Utsab Gautam — Computer Engineer</title>
+  <desc id="d">Full Stack Developer and QA at Nest Nepal. Code. Build. Test. Ship.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a13"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0.12" cy="0.05" r="0.55">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.8" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lamp" cx="0.97" cy="1" r="0.35">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="txt" x1="0" x2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="0.65" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1c2740" stroke-opacity="0.45" stroke-width="1"/>
+    </pattern>
+    <clipPath id="screen"><rect x="742" y="78" width="388" height="232" rx="6"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .line { opacity: 0; animation: show 6s infinite; }
+      .l1 { animation-delay: .2s } .l2 { animation-delay: .5s } .l3 { animation-delay: .8s }
+      .l4 { animation-delay: 1.1s } .l5 { animation-delay: 1.4s } .l6 { animation-delay: 1.7s }
+      .l7 { animation-delay: 2s } .l8 { animation-delay: 2.3s }
+      @keyframes show { 0%, 2% { opacity: 0 } 6%, 88% { opacity: 1 } 96%, 100% { opacity: 0 } }
+      .chart { stroke-dasharray: 420; stroke-dashoffset: 420; animation: draw 6s ease-out infinite; }
+      @keyframes draw { 0%, 35% { stroke-dashoffset: 420 } 70%, 92% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 420 } }
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+      .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: center; }
+      @keyframes pulse { 0%, 100% { opacity: .55 } 50% { opacity: 1 } }
+      @media (prefers-reduced-motion: reduce) {
+        .line, .chart, .caret, .pulse { animation: none; opacity: 1; stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- room -->
+  <rect width="1200" height="430" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="430" rx="18" fill="url(#glowBlue)"/>
+  <rect width="1200" height="430" rx="18" fill="url(#glowViolet)"/>
+  <rect width="1200" height="430" rx="18" fill="url(#lamp)"/>
+
+  <!-- left: identity -->
+  <g class="sans">
+    <rect x="64" y="70" width="248" height="30" rx="15" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.45"/>
+    <circle class="pulse" cx="84" cy="85" r="5" fill="#39d353"/>
+    <text x="98" y="90.5" font-size="14" fill="#c7d2fe">Full Stack Developer &amp; QA</text>
+
+    <text x="62" y="172" font-size="66" font-weight="800" fill="#e8edf6" letter-spacing="-1">UTSAB GAUTAM</text>
+    <text x="62" y="236" font-size="56" font-weight="800" fill="url(#txt)" letter-spacing="-1">COMPUTER ENGINEER</text>
+
+    <text x="64" y="282" font-size="18" fill="#8b98ae">Building scalable web apps at Nest Nepal · Kathmandu, Nepal</text>
+    <text x="64" y="330" font-size="15" font-weight="700" fill="#64748b" letter-spacing="5">CODE. BUILD. TEST. SHIP.</text>
+  </g>
+
+  <!-- right: monitor -->
+  <g>
+    <rect x="730" y="66" width="412" height="256" rx="14" fill="#05080f" stroke="#263452"/>
+    <rect x="742" y="78" width="388" height="232" rx="6" fill="#0a1020"/>
+    <g clip-path="url(#screen)">
+      <!-- title bar -->
+      <rect x="742" y="78" width="388" height="24" fill="#0e1628"/>
+      <circle cx="756" cy="90" r="4" fill="#ff5f57"/><circle cx="770" cy="90" r="4" fill="#febc2e"/><circle cx="784" cy="90" r="4" fill="#28c840"/>
+      <text class="mono" x="800" y="94" font-size="11" fill="#64748b">engineer.ts</text>
+      <!-- code -->
+      <g class="mono" font-size="12.5">
+        <text class="line l1" x="756" y="124"><tspan fill="#c792ea">const</tspan><tspan fill="#82aaff"> engineer</tspan><tspan fill="#e8edf6"> = {</tspan></text>
+        <text class="line l2" x="772" y="143"><tspan fill="#e8edf6">name: </tspan><tspan fill="#c3e88d">"Utsab Gautam"</tspan><tspan fill="#e8edf6">,</tspan></text>
+        <text class="line l3" x="772" y="162"><tspan fill="#e8edf6">alias: </tspan><tspan fill="#c3e88d">"Avi"</tspan><tspan fill="#e8edf6">,</tspan></text>
+        <text class="line l4" x="772" y="181"><tspan fill="#e8edf6">stack: [</tspan><tspan fill="#c3e88d">"Next.js"</tspan><tspan fill="#e8edf6">, </tspan><tspan fill="#c3e88d">"Node"</tspan><tspan fill="#e8edf6">, </tspan><tspan fill="#c3e88d">"Postgres"</tspan><tspan fill="#e8edf6">],</tspan></text>
+        <text class="line l5" x="772" y="200"><tspan fill="#e8edf6">qa: </tspan><tspan fill="#c3e88d">"Playwright + Vitest"</tspan><tspan fill="#e8edf6">,</tspan></text>
+        <text class="line l6" x="772" y="219"><tspan fill="#e8edf6">learning: [</tspan><tspan fill="#c3e88d">"AI/ML"</tspan><tspan fill="#e8edf6">],</tspan></text>
+        <text class="line l7" x="756" y="238" fill="#e8edf6">};</text>
+        <text class="line l8" x="756" y="262" fill="#64748b">// ship(engineer) → production</text>
+      </g>
+      <rect class="caret" x="972" y="252" width="8" height="14" fill="#3b82f6"/>
+      <!-- mini chart -->
+      <polygon points="1010,300 1010,282 1032,276 1054,284 1076,266 1098,270 1120,252 1120,300" fill="url(#area)" opacity="0.8"/>
+      <polyline class="chart" points="1010,282 1032,276 1054,284 1076,266 1098,270 1120,252" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <!-- stand + desk -->
+    <rect x="916" y="322" width="40" height="26" fill="#121b30"/>
+    <rect x="880" y="348" width="112" height="7" rx="3.5" fill="#1a2440"/>
+    <rect x="640" y="356" width="560" height="2" fill="#fbbf24" fill-opacity="0.25"/>
+  </g>
+</svg>
