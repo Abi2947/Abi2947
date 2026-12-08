@@ -69,10 +69,10 @@ On the side I freelance on e-commerce, POS and ERP systems.
 ## 📌 Featured projects
 
 <p align="center">
-  <a href="https://github.com/Abi2947/major_model/tree/avi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=major_model&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Nepali Hand Sign Recognition" /></a>
-  <a href="https://github.com/Abi2947/Farmers_Work"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=Farmers_Work&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Farmers Work" /></a>
-  <a href="https://github.com/Abi2947/Blog_Management_System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=Blog_Management_System&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Blog Management System" /></a>
-  <a href="https://github.com/Abi2947/Chat_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abi2947&repo=Chat_app&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Chat App" /></a>
+  <a href="https://github.com/Abi2947/major_model/tree/avi"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Abi2947&repo=major_model&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Nepali Hand Sign Recognition" /></a>
+  <a href="https://github.com/Abi2947/Farmers_Work"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Abi2947&repo=Farmers_Work&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Farmers Work" /></a>
+  <a href="https://github.com/Abi2947/Blog_Management_System"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Abi2947&repo=Blog_Management_System&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Blog Management System" /></a>
+  <a href="https://github.com/Abi2947/Chat_app"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Abi2947&repo=Chat_app&theme=transparent&hide_border=true&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&bg_color=0b1120" width="49%" alt="Chat App" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -80,11 +80,11 @@ On the side I freelance on e-commerce, POS and ERP systems.
 ## 📈 Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abi2947&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b1120&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&ring_color=7c5cff" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Abi2947&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b1120&title_color=a78bfa&text_color=8b98ae&icon_color=3b82f6&ring_color=7c5cff" height="160" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=Abi2947&hide_border=true&background=0b1120&ring=7c5cff&fire=3b82f6&currStreakLabel=a78bfa&sideLabels=8b98ae&dates=64748b&stroke=1c2740&currStreakNum=e8edf6&sideNums=e8edf6" height="160" alt="Contribution streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abi2947&bg_color=0b1120&color=8b98ae&line=7c5cff&point=3b82f6&area=true&area_color=3b82f6&hide_border=true&radius=12&custom_title=Contributions" width="100%" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abi2947&theme=github_dark" width="100%" alt="Contribution graph" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
