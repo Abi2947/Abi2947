@@ -85,8 +85,6 @@ On the side I freelance on e-commerce, POS and ERP systems.
 </p>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abi2947&theme=github_dark" width="100%" alt="Contribution graph" />
-  <br /><br />
-  <img src="https://ghchart.rshah.org/7c5cff/Abi2947" width="100%" alt="Contribution calendar" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
